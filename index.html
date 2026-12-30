@@ -2,873 +2,213 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>La Cocina de Lur, comidas para llevar en València (propuesta de web)</title>
-<meta name="description" content="Propuesta de diseño web, no oficial, para La Cocina de Lur: comida casera para llevar en Ramiro de Maeztu, 17, València. Pizarra del día y platos de la casa.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La Cocina de Lur, propuesta de web</title>
+<meta name="claude:search" content="Web de una casa de comidas para llevar en València. Los platos, dibujados en 3D, se añaden desde una pizarra de tiza y aparecen servidos en una mesa redonda; luego se envía el encargo por WhatsApp. Mantel de cuadros azules, colores vivos, mapa del barrio y una persiana que se abre. Es una propuesta de diseño, no la web oficial.">
+<meta name="description" content="Propuesta de web, no oficial, para La Cocina de Lur: comida casera para llevar en Ramiro de Maeztu, 17, València.">
+<link rel="canonical" href="https://carloscorderoramos-rgb.github.io/lacocinadelur/">
+<meta property="og:url" content="https://carloscorderoramos-rgb.github.io/lacocinadelur/">
+<meta property="og:image" content="https://carloscorderoramos-rgb.github.io/lacocinadelur/img/portada.jpg">
 <!-- GOOGLE SEARCH CONSOLE: pega justo debajo de esta línea la etiqueta que te da Google -->
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
-<meta property="og:title" content="La Cocina de Lur, comidas para llevar en València (propuesta de web)">
-<meta property="og:description" content="Propuesta de diseño web, no oficial, para La Cocina de Lur: comida casera para llevar en Ramiro de Maeztu, 17, València. Pizarra del día y platos de la casa.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23F5B301'/><text x='16' y='24' font-size='22' font-weight='bold' text-anchor='middle' font-family='sans-serif' fill='%232B1230'>L</text></svg>">
-<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
-<style>
-:root{
-  --azafran:#F5B301;
-  --azafran-claro:#FBD66B;
-  --berenjena:#2B1230;
-  --berenjena-2:#44224B;
-  --papel:#FFFDF6;
-  --lino:#F3EFE4;
-  --rotulador:#D7261A;
-  --haba:#2F7A43;
-  --pizarra:#1F2623;
-  --pizarra-2:#2A332F;
-  --tiza:#F4F1E6;
-  --madera:#B9741F;
-  --tinta-suave:#5E4A62;
-  --ancho:1200px;
-  --borde:2px solid var(--berenjena);
-  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,"Segoe UI",Roboto,sans-serif;
-  --mano:"Caveat","Segoe Print","Bradley Hand","Comic Sans MS",cursive;
-  --barra:0px;
-}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--papel);color:var(--berenjena);font-family:var(--display);font-size:1.0625rem;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-img,svg,iframe{max-width:100%;display:block}
-a{color:inherit}
-h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}
-ul,ol{list-style:none}
-button,input,textarea{font:inherit;color:inherit}
-button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
-:focus-visible{outline:3px solid var(--berenjena);outline-offset:3px;border-radius:6px}
-.sobre-oscuro :focus-visible{outline-color:var(--azafran)}
-.contenedor{width:100%;max-width:calc(var(--ancho) + 32px);margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.salto{position:absolute;left:-999px;top:0;background:var(--berenjena);color:var(--papel);padding:.75rem 1rem;z-index:100}
-.salto:focus{left:1rem;top:1rem}
-
-/* Botones */
-.boton{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:52px;padding:.8rem 1.5rem;border-radius:999px;border:var(--borde);background:var(--berenjena);color:var(--papel);font-weight:700;font-size:1.05rem;line-height:1.15;text-align:center;text-decoration:none;cursor:pointer;transition:transform .15s ease,background-color .15s ease}
-.boton:hover{background:var(--berenjena-2)}
-.boton:active{transform:translateY(2px)}
-.boton.hueco{background:transparent;color:var(--berenjena)}
-.boton.hueco:hover{background:rgba(43,18,48,.08)}
-.boton.sol{background:var(--azafran);border-color:var(--berenjena);color:var(--berenjena)}
-.boton.sol:hover{background:var(--azafran-claro)}
-.boton.wa{background:var(--haba);border-color:var(--haba);color:#fff}
-.boton.wa:hover{background:#25663A}
-
-/* Cabecera */
-.cabecera{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:var(--azafran);border-bottom:var(--borde)}
-.cabecera .contenedor{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
-.marca{font-weight:800;font-size:1.4rem;letter-spacing:-.03em;text-decoration:none;line-height:1}
-.marca small{display:block;font-family:var(--mano);font-weight:700;font-size:1.05rem;letter-spacing:0;margin-top:2px}
-.nav{display:flex;align-items:center;gap:1.6rem}
-.nav a:not(.boton){text-decoration:none;font-weight:500;padding:.4rem 0;border-bottom:2px solid transparent}
-.nav a:not(.boton):hover{border-color:var(--berenjena)}
-.nav .boton{min-height:44px;padding:.5rem 1.1rem;font-size:.98rem}
-@media (max-width:900px){.nav a:not(.boton){display:none}}
-
-/* Portada */
-.portada{background:var(--azafran);padding:clamp(2rem,5vw,4.5rem) 0 clamp(3rem,6vw,5.5rem);overflow:clip}
-.portada .contenedor{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(1.75rem,4vw,4rem);align-items:center}
-.estado{display:inline-flex;align-items:center;gap:.55rem;padding:.35rem .9rem .35rem .7rem;border:var(--borde);border-radius:999px;background:var(--papel);font-weight:700;font-size:.98rem;margin-bottom:1.3rem}
-.estado::before{content:"";width:.7rem;height:.7rem;border-radius:50%;background:var(--haba);flex:none}
-.estado.cerrado::before{background:var(--rotulador)}
-.portada h1{font-size:clamp(2.5rem,5.6vw,5rem);font-weight:800;line-height:.94;letter-spacing:-.045em;text-wrap:balance}
-.entrada{margin-top:1.4rem;font-size:clamp(1.1rem,1.5vw,1.3rem);max-width:36ch;line-height:1.45;text-wrap:pretty}
-.entrada strong{white-space:nowrap}
-.acciones{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
-.nota-google{margin-top:1.4rem;font-weight:700}
-.nota-google a{text-underline-offset:4px}
-.nota-google .estrellas{letter-spacing:.08em;margin-right:.3rem}
-
-/* La pizarra */
-.pizarra{background:linear-gradient(135deg,#D69A3C 0%,var(--madera) 45%,#C98A2E 60%,#9C5E14 100%);padding:clamp(10px,1.4vw,16px);border:var(--borde);border-radius:6px;box-shadow:10px 10px 0 var(--berenjena);transform:rotate(1.2deg)}
-.pizarra-fondo{background-color:var(--pizarra);background-image:radial-gradient(ellipse 60% 40% at 30% 20%,rgba(255,255,255,.07),transparent 70%),radial-gradient(ellipse 50% 35% at 75% 80%,rgba(255,255,255,.05),transparent 70%);color:var(--tiza);padding:clamp(1rem,2.4vw,1.8rem) clamp(.8rem,2vw,1.5rem) clamp(1rem,2vw,1.4rem);border-radius:2px;font-family:var(--mano);box-shadow:inset 0 0 0 1px rgba(0,0,0,.5)}
-.pizarra-dia{font-size:clamp(2.2rem,3.6vw,3rem);font-weight:700;line-height:1;text-align:center;letter-spacing:.02em}
-.pizarra-dia::after{content:"";display:block;width:min(12rem,60%);height:3px;margin:.35rem auto .7rem;background:var(--tiza);border-radius:3px;opacity:.85;transform:rotate(-1deg)}
-.tiza{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:.6rem;width:100%;min-height:46px;padding:.15rem .2rem .15rem .1rem;border:0;border-radius:8px;background:transparent;color:inherit;font-family:inherit;font-size:clamp(1.42rem,1.9vw,1.72rem);font-weight:600;line-height:1.05;text-align:left;cursor:pointer}
-.tiza:hover{background:rgba(255,255,255,.08)}
-.tiza:focus-visible{outline-color:var(--azafran)}
-.t-nombre::before{content:"– ";opacity:.75}
-.t-precio{font-weight:700;white-space:nowrap}
-.t-mas{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:2px solid var(--tiza);font-family:var(--display);font-size:1.15rem;font-weight:700;line-height:1}
-.tiza.dentro .t-mas{background:var(--azafran);border-color:var(--azafran);color:var(--berenjena)}
-.tiza.dentro .t-nombre{color:var(--azafran-claro)}
-.pizarra-mas{font-size:1.5rem;text-align:center;margin-top:.3rem;opacity:.85}
-.pizarra-pie{margin-top:1.4rem;font-size:.98rem;font-weight:500;max-width:46ch}
-.pizarra-pie a{font-weight:700;text-underline-offset:3px}
-@keyframes escribir{from{opacity:0;clip-path:inset(0 100% 0 0)}to{opacity:1;clip-path:inset(0 0 0 0)}}
-.pizarra-lineas li{animation:escribir .5s ease-out both;animation-delay:calc(var(--i) * 70ms + 150ms)}
-@media (max-width:900px){
-  .solo-ancho{display:none}
-  .portada .contenedor{grid-template-columns:1fr}
-  .pizarra{transform:none;box-shadow:6px 6px 0 var(--berenjena)}
-}
-
-/* Secciones */
-.seccion{padding:clamp(3.25rem,7vw,6.5rem) 0}
-.titulo{font-size:clamp(1.9rem,4.4vw,3.4rem);font-weight:800;letter-spacing:-.04em;line-height:1;text-wrap:balance}
-.bajada{margin-top:1rem;max-width:58ch;color:var(--tinta-suave);font-size:1.1rem;text-wrap:pretty}
-
-/* Combinaciones */
-.combos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;margin-top:2.25rem}
-.combo{display:flex;flex-direction:column;gap:.9rem;padding:1.4rem;border:var(--borde);border-radius:18px;background:var(--papel)}
-.combo:first-child{background:var(--azafran)}
-.combo ul{display:grid;gap:.2rem;font-size:1.2rem;font-weight:700;letter-spacing:-.02em;line-height:1.25}
-.combo li span{font-weight:400;color:var(--tinta-suave);font-size:.98rem;letter-spacing:0}
-.combo:first-child li span{color:var(--berenjena)}
-.combo .suma{font-size:clamp(2.4rem,4vw,3.1rem);font-weight:800;letter-spacing:-.04em;line-height:1;margin-top:auto}
-.combo .boton{min-height:46px;padding:.5rem 1.1rem;font-size:1rem;align-self:flex-start}
-@media (max-width:820px){
-  .combos{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:minmax(250px,78%);overflow-x:auto;scroll-snap-type:x mandatory;padding:0 1rem 1rem;margin-inline:-1rem;scrollbar-width:none}
-  .combos::-webkit-scrollbar{display:none}
-  .combo{scroll-snap-align:center}
-}
-
-/* Un día en Lur */
-.dia{display:grid;grid-template-columns:repeat(3,1fr);margin-top:2.75rem;border-top:var(--borde)}
-.dia li{padding:1.5rem 1.6rem 0 0}
-.dia li+li{padding-left:1.6rem;border-left:var(--borde)}
-.dia .hora{font-family:var(--mano);font-size:1.9rem;font-weight:700;color:var(--rotulador);line-height:1}
-.dia h3{font-size:1.4rem;font-weight:700;letter-spacing:-.02em;margin:.5rem 0 .4rem}
-.dia p:last-child{color:var(--tinta-suave)}
-@media (max-width:760px){
-  .dia{grid-template-columns:1fr}
-  .dia li,.dia li+li{padding:1.3rem 0;border-left:0}
-  .dia li+li{border-top:var(--borde)}
-}
-
-/* Especialidades */
-.casa{background:var(--lino);border-block:var(--borde)}
-.grupo{margin-top:2.6rem}
-.grupo-cab{display:flex;flex-wrap:wrap;align-items:baseline;gap:.3rem 1rem;margin-bottom:1.1rem}
-.grupo-cab h3{font-size:1.7rem;font-weight:800;letter-spacing:-.03em}
-.grupo-cab p{font-family:var(--mano);font-size:1.45rem;color:var(--rotulador);line-height:1.1}
-.bandejas{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:1.5rem 1.25rem}
-.plato-ficha{display:flex;flex-direction:column}
-.bandeja{position:relative;aspect-ratio:16/10;border-radius:16px;padding:11px;background:linear-gradient(145deg,#F4F4F1 0%,#B4B5B0 38%,#ECECE8 58%,#9A9B96 100%);box-shadow:0 3px 0 #77786F}
-.comida{height:100%;border-radius:8px;box-shadow:inset 0 8px 12px rgba(43,18,48,.38),inset 0 -2px 4px rgba(255,255,255,.2)}
-.c-croqueta{background-color:#B9781F;background-image:radial-gradient(ellipse 26px 15px at 30px 20px,#E3A94A 60%,transparent 62%),radial-gradient(ellipse 26px 15px at 74px 44px,#D99A38 60%,transparent 62%);background-size:92px 52px}
-.c-arroz{background-color:#F0AE12;background-image:radial-gradient(#FBDC7C 1.6px,transparent 2px),radial-gradient(#C98708 1.4px,transparent 2px);background-size:9px 9px,13px 13px;background-position:0 0,4px 6px}
-.c-horno{background-color:#C7791A;background-image:radial-gradient(circle at 28px 26px,#7A2E12 0 9px,transparent 10px),radial-gradient(circle at 70px 52px,#E8C46A 0 7px,transparent 8px),radial-gradient(#E9A63A 1.6px,transparent 2px);background-size:96px 72px,96px 72px,9px 9px}
-.c-costra{background-color:#E9B93A;background-image:radial-gradient(circle at 30% 40%,#F6D879 0 18%,transparent 19%),radial-gradient(circle at 70% 65%,#D99A1E 0 14%,transparent 15%);background-size:70px 60px}
-.c-guiso{background-color:#6E2F16;background-image:radial-gradient(ellipse 34px 22px at 36px 28px,#8F4A22 60%,transparent 62%),radial-gradient(ellipse 28px 18px at 92px 56px,#55210D 60%,transparent 62%);background-size:124px 76px}
-.c-berenjena{background-color:#4A2150;background-image:radial-gradient(ellipse 38px 20px at 46px 26px,#E8C46A 55%,transparent 57%),radial-gradient(ellipse 38px 20px at 46px 26px,#6B3373 72%,transparent 74%);background-size:104px 56px}
-.c-rosa{background-color:#F2B4B0;background-image:radial-gradient(#F9D6D2 2.5px,transparent 3px),radial-gradient(#E58F8B 2px,transparent 2.6px);background-size:17px 15px,23px 19px;background-position:0 0,7px 9px}
-.c-pulpo{background-color:#EFE2BF;background-image:radial-gradient(circle,#B6537A 0 4px,#EFE2BF 4.5px 7px,#B6537A 7.5px 9px,transparent 9.5px),radial-gradient(#FBF4DC 2.5px,transparent 3px);background-size:58px 46px,15px 15px}
-.c-pepito{background-color:#C98A3C;background-image:radial-gradient(ellipse 40px 16px at 50px 22px,#EBC078 60%,transparent 62%);background-size:100px 44px}
-.c-queso{background-color:#D9A235;background-image:radial-gradient(circle at 32px 30px,#F3D27A 0 17px,transparent 18px),radial-gradient(circle at 60px 54px,#B5203B 0 6px,transparent 7px);background-size:84px 66px}
-.c-pollo{background-color:#A9571A;background-image:radial-gradient(ellipse 46px 30px at 56px 36px,#D48A34 60%,transparent 62%),radial-gradient(ellipse 14px 10px at 104px 62px,#E9C36A 60%,transparent 62%);background-size:128px 80px}
-.cartelito{position:absolute;left:18px;bottom:-12px;max-width:calc(100% - 36px);background:var(--papel);border:1.5px solid var(--berenjena);border-radius:3px;padding:.15rem .7rem .2rem;font-family:var(--mano);font-weight:700;font-size:1.45rem;line-height:1.15;color:var(--rotulador);transform:rotate(-3deg);box-shadow:3px 3px 0 rgba(43,18,48,.85)}
-.plato-ficha:nth-child(even) .cartelito{transform:rotate(2deg);left:auto;right:18px}
-.plato-ficha h4{font-size:1.12rem;font-weight:700;letter-spacing:-.015em;line-height:1.25;margin-top:1.5rem}
-.plato-ficha .detalle{color:var(--tinta-suave);font-size:.97rem;margin-top:.2rem;flex:1}
-.anadir{margin-top:.8rem;align-self:flex-start;min-height:44px;padding:.4rem 1rem;border-radius:999px;border:var(--borde);background:var(--papel);font-weight:700;cursor:pointer;transition:background-color .15s ease}
-.anadir:hover{background:var(--azafran)}
-.anadir.dentro{background:var(--haba);border-color:var(--haba);color:#fff}
-@media (max-width:700px){
-  .bandejas{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:minmax(210px,64%);overflow-x:auto;scroll-snap-type:x mandatory;gap:1rem;padding:0 1rem 1.1rem;margin-inline:-1rem;scrollbar-width:none}
-  .bandejas::-webkit-scrollbar{display:none}
-  .plato-ficha{scroll-snap-align:center}
-  .grupo{margin-top:2.1rem}
-}
-.nota-carta{margin-top:2.6rem;padding:1.2rem 1.4rem;border:2px dashed var(--berenjena);border-radius:12px;max-width:70ch}
-.nota-carta a{font-weight:700}
-
-/* Encargo */
-.encargo{background:var(--berenjena);color:var(--papel)}
-.encargo .bajada{color:#D9C9DC}
-.encargo-rejilla{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(2rem,5vw,4.5rem);align-items:start}
-.pasos-encargo{margin-top:2rem;display:grid;gap:1rem}
-.pasos-encargo li{display:flex;gap:.9rem;align-items:baseline}
-.pasos-encargo span{font-family:var(--mano);font-size:1.9rem;color:var(--azafran);line-height:1;min-width:1.2ch}
-.tique{position:relative;background:var(--papel);color:var(--berenjena);padding:1.7rem clamp(1.1rem,3vw,2rem) 2rem;border-radius:4px 4px 0 0}
-.tique::after{content:"";position:absolute;left:0;right:0;top:100%;height:12px;background:linear-gradient(135deg,var(--papel) 50%,transparent 50%) 0 0/16px 12px,linear-gradient(225deg,var(--papel) 50%,transparent 50%) 0 0/16px 12px}
-.tique :focus-visible{outline-color:var(--berenjena)}
-.tique h3{font-size:1.5rem;font-weight:800;letter-spacing:-.03em}
-.vacio{margin-top:1rem;padding:1.2rem;border:2px dashed rgba(43,18,48,.4);border-radius:10px;color:var(--tinta-suave)}
-.lineas{margin-top:1rem}
-.lineas li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.4rem .8rem;padding:.7rem 0;border-bottom:1.5px dashed rgba(43,18,48,.3)}
-.lineas .nombre{font-weight:500;line-height:1.25}
-.lineas .nombre small{display:block;color:var(--tinta-suave);font-weight:400;font-size:.92rem}
-.cantidad{display:flex;align-items:center;gap:.15rem}
-.cantidad button{width:42px;height:42px;border-radius:50%;border:var(--borde);background:transparent;font-weight:700;font-size:1.2rem;line-height:1;cursor:pointer}
-.cantidad button:hover{background:var(--azafran)}
-.cantidad output{min-width:2ch;text-align:center;font-weight:700;font-size:1.1rem}
-.total{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-top:1rem;font-weight:800;font-size:1.35rem;letter-spacing:-.02em}
-.total-nota{color:var(--tinta-suave);font-size:.95rem;margin-top:.2rem}
-.campos{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.5rem}
-.campo{display:flex;flex-direction:column;gap:.3rem;min-width:0}
-.campo.ancho{grid-column:1/-1}
-.campo label{font-weight:700;font-size:.98rem}
-.campo input,.campo textarea{min-height:50px;padding:.6rem .8rem;border:var(--borde);border-radius:8px;background:#fff;width:100%;font-size:1rem}
-.campo textarea{min-height:84px;resize:vertical}
-.campo .error{color:var(--rotulador);font-weight:500;font-size:.95rem}
-.campo .ayuda{color:var(--tinta-suave);font-size:.92rem}
-.enviar{margin-top:1.5rem;display:grid;gap:.7rem}
-.enviar .boton{width:100%}
-.letra-pequena{font-size:.92rem;color:var(--tinta-suave);margin-top:.9rem}
-@media (max-width:900px){.encargo-rejilla{grid-template-columns:1fr}}
-@media (max-width:520px){.campos{grid-template-columns:1fr}}
-
-/* Lourdes */
-.lourdes .contenedor{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(2rem,6vw,5rem);align-items:start}
-.cita{font-size:clamp(2.6rem,6.2vw,5.2rem);font-weight:800;letter-spacing:-.045em;line-height:.95}
-.cita-firma{font-family:var(--mano);font-size:1.7rem;color:var(--rotulador);margin-top:1rem}
-.historia p+p{margin-top:1rem}
-.historia p{max-width:60ch;text-wrap:pretty}
-.historia .titulo{font-size:clamp(1.55rem,3vw,2.2rem);margin-bottom:1.2rem}
-.avales{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}
-.aval{border:var(--borde);border-radius:12px;padding:1.1rem 1.2rem}
-.aval.ancho{grid-column:1/-1}
-.aval strong{display:block;font-size:1.9rem;font-weight:800;letter-spacing:-.03em;line-height:1.05}
-.aval span{color:var(--tinta-suave);font-size:.98rem}
-.aval a{font-weight:700}
-@media (min-width:861px){.lourdes figure{position:sticky;top:110px}}
-@media (max-width:860px){.lourdes .contenedor{grid-template-columns:1fr}}
-@media (max-width:480px){.avales{grid-template-columns:1fr}}
-
-/* Dónde */
-.donde{background:var(--azafran);border-top:var(--borde)}
-.donde .contenedor{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(2rem,5vw,4rem);align-items:stretch}
-.datos{display:grid;gap:1.3rem;margin-top:2rem}
-.datos dt{font-family:var(--mano);font-size:1.5rem;font-weight:700;line-height:1}
-.datos dd{margin-top:.2rem;font-size:1.18rem;font-weight:500}
-.datos dd a{text-underline-offset:4px}
-.mapa{position:relative;min-height:380px;border:var(--borde);border-radius:16px;overflow:hidden;box-shadow:10px 10px 0 var(--berenjena);background-color:var(--papel);background-image:linear-gradient(rgba(43,18,48,.09) 2px,transparent 2px),linear-gradient(90deg,rgba(43,18,48,.09) 2px,transparent 2px),linear-gradient(rgba(43,18,48,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(43,18,48,.05) 1px,transparent 1px);background-size:120px 120px,120px 120px,30px 30px,30px 30px}
-.mapa-portada{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;text-align:center;gap:.5rem;padding:2rem}
-.chincheta{width:34px;height:34px;border-radius:50% 50% 50% 0;background:var(--rotulador);border:var(--borde);transform:rotate(-45deg);margin-bottom:.6rem}
-.mapa-portada strong{font-size:1.5rem;letter-spacing:-.02em;line-height:1.1}
-.mapa-portada .boton{margin-top:.8rem}
-.mapa-portada small{max-width:32ch;color:var(--tinta-suave)}
-.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-@media (max-width:860px){
-  .donde .contenedor{grid-template-columns:1fr}
-  .mapa{min-height:320px;box-shadow:6px 6px 0 var(--berenjena)}
-}
-
-/* Pie */
-.pie{background:var(--berenjena);color:#D9C9DC;padding:2.5rem 0 calc(2.5rem + var(--barra))}
-.pie .contenedor{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem 2rem}
-.pie strong{color:var(--papel)}
-.pie a{text-underline-offset:4px}
-
-/* Barra móvil y aviso de encargo */
-.barra-movil{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;grid-template-columns:1fr 1.5fr 1fr;background:var(--papel);border-top:var(--borde);padding-bottom:env(safe-area-inset-bottom)}
-.barra-movil a{display:flex;align-items:center;justify-content:center;min-height:58px;font-weight:700;text-decoration:none;text-align:center;line-height:1.1;padding:.3rem}
-.barra-movil a+a{border-left:var(--borde)}
-.barra-movil .principal{background:var(--berenjena);color:var(--papel)}
-.aviso-encargo{position:fixed;right:calc(1.5rem + env(safe-area-inset-right,0px));bottom:calc(1.5rem + env(safe-area-inset-bottom,0px));z-index:45;box-shadow:6px 6px 0 var(--berenjena)}
-.aviso-encargo[hidden]{display:none}
-@media (max-width:900px){
-  :root{--barra:calc(58px + env(safe-area-inset-bottom))}
-  .barra-movil{display:grid}
-  .aviso-encargo{display:none}
-}
-
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .pizarra-lineas li{animation:none}
-  *{transition:none!important}
-}
-@media print{
-  .cabecera,.barra-movil,.aviso-encargo,.encargo,.mapa{display:none!important}
-}
-
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--berenjena)}
-.demo{background:var(--berenjena);color:var(--papel);font-size:.95rem;line-height:1.4;padding-block:.6rem}
-.demo strong{color:var(--azafran)}
-.vista{margin-top:1.2rem;padding:1rem 1.1rem;border:var(--borde);border-radius:10px;background:#fff}
-.vista h4{font-size:1.05rem;font-weight:800}
-.vista pre{margin:.6rem 0 0;white-space:pre-wrap;overflow-wrap:anywhere;font-family:var(--display);font-size:.98rem;line-height:1.45}
-.vista .boton{width:100%;margin-top:.9rem}
-.vista small{display:block;margin-top:.6rem;color:var(--tinta-suave)}
-</style>
+<meta property="og:title" content="La Cocina de Lur, propuesta de web">
+<meta property="og:description" content="Propuesta de web, no oficial, para La Cocina de Lur: comida casera para llevar en Ramiro de Maeztu, 17, València.">
+<meta name="theme-color" content="#2450a8">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%232450a8'/><circle cx='16' cy='16' r='12.4' fill='%23fcfbf6'/><circle cx='16' cy='16' r='7' fill='%23ffc438'/></svg>">
+<link rel="stylesheet" href="fuentes.css">
+<link rel="stylesheet" href="estilo.css">
+<script>if(!matchMedia("(prefers-reduced-motion:reduce)").matches)document.documentElement.classList.add("mov")</script>
 </head>
 <body>
-
-
-<a class="salto" href="#pizarra">Ir a la pizarra de hoy</a>
-
-<div class="demo"><div class="contenedor"><strong>Propuesta de diseño.</strong> Esta página no es la web oficial de La Cocina de Lur. Precios, horario y encargos están pendientes de confirmar con el negocio, y los encargos de esta demo no le llegan.</div></div>
+<a class="salto" href="#pizarra">Ir a la pizarra</a>
+<p class="aviso"><b>Propuesta de web.</b> No es la página oficial de La Cocina de Lur: precios y horario están por confirmar y los encargos no le llegan.</p>
 
 <header class="cabecera">
-  <div class="contenedor">
-    <a class="marca" href="#inicio" aria-label="La Cocina de Lur, inicio">La Cocina de Lur<small>comidas para llevar</small></a>
-    <nav class="nav" aria-label="Principal">
-      <a href="#pizarra">La pizarra</a>
-      <a href="#casa">Platos de la casa</a>
-      <a href="#encargo">Encargos</a>
-      <a href="#donde">Dónde estamos</a>
-      <a class="boton" href="tel:+34960691227">Llamar</a>
-    </nav>
-  </div>
+  <a class="marca" href="#inicio">La Cocina de Lur</a>
+  <nav aria-label="Secciones">
+    <a href="#pizarra">La pizarra</a>
+    <a href="#casa">Platos de la casa</a>
+    <a href="#encargo">Encargo</a>
+    <a href="#donde">Dónde estamos</a>
+  </nav>
+  <a class="tel" href="tel:+34960691227"><svg aria-hidden="true"><use href="#i-tel"/></svg>960 69 12 27</a>
 </header>
 
 <main id="inicio">
-  <section class="portada">
-    <div class="contenedor">
-      <div>
-        <p class="estado" id="estado" aria-live="polite">Todos los días de 12:00 a 16:00</p>
-        <h1>Tú pon la mesa. De cocinar ya se ha encargado Lourdes.</h1>
-        <p class="entrada">Comida casera hecha cada mañana, con raciones <strong>desde <span id="desde">2,50 €</span></strong>. Elige en la pizarra, encárgalo por WhatsApp y pasa a recogerlo.</p>
-        <div class="acciones">
-          <a class="boton" href="#pizarra">Elegir en la pizarra</a>
-          <a class="boton hueco solo-ancho" href="tel:+34960691227">Llamar al 960 69 12 27</a>
-        </div>
-        <p class="nota-google"><a href="https://www.google.com/maps/search/?api=1&query=La+cocina+de+Lur+Val%C3%A8ncia&query_place_id=ChIJYRwy7h5JYA0RtGr7r6kIUJc" target="_blank" rel="noopener"><span class="estrellas" aria-hidden="true">★★★★★</span> 4,6 sobre 5 en Google, con 145 reseñas</a></p>
+
+<section class="puesta" id="puesta" aria-labelledby="t-inicio">
+  <img class="tela" alt="" src="img/mantel-1200.webp" srcset="img/mantel-1200.webp 1200w, img/mantel-2200.webp 2200w" sizes="(max-width:860px) 1200px, 100vw" width="2200" height="1467" fetchpriority="high">
+  <div class="cosa ancha" style="--w:24;--h:24;--x:-21;--y:26.5;--g:-14deg;--t:330ms;--v:-40deg"><img src="img/pan.webp" alt="" width="460" height="460"></div>
+  <div class="cosa ancha" style="--w:6;--h:24;--x:-31.5;--y:-.5;--g:-2deg;--t:210ms;--v:14deg"><img src="img/tenedor.webp" alt="" width="150" height="600"></div>
+  <div class="cosa ancha" style="--w:6;--h:24;--x:31.2;--y:-.5;--g:1deg;--t:240ms;--v:-14deg"><img src="img/cuchillo.webp" alt="" width="150" height="600"></div>
+  <div class="cosa ancha" style="--w:6;--h:24;--x:35.4;--y:.5;--g:3deg;--t:290ms;--v:-14deg"><img src="img/cuchara.webp" alt="" width="150" height="600"></div>
+  <div class="cosa" style="--w:40;--x:-44;--y:-18;--mx:13;--my:-37;--g:0deg;--t:60ms"><img src="img/paella.webp" alt="" width="746" height="746"></div>
+  <div class="cosa" style="--w:30;--x:47;--y:-15.5;--mx:-15.5;--my:-34;--t:130ms;--v:-60deg"><img src="img/croquetas.webp" alt="" width="560" height="560"></div>
+  <div class="cosa" style="--w:30;--x:-45.5;--y:18.5;--mx:-14;--my:37.5;--t:180ms;--v:-50deg"><img src="img/garbanzos.webp" alt="" width="560" height="560"><span class="vaho"><i></i><i></i><i></i></span></div>
+  <div class="cosa" style="--w:30;--x:45;--y:17;--mx:15.5;--my:39.5;--t:250ms"><img src="img/arrozhorno.webp" alt="" width="560" height="560"><span class="vaho"><i></i><i></i><i></i></span></div>
+  <div class="cosa ancha" style="--w:30;--x:13;--y:-32.5;--t:290ms"><img src="img/huevosrotos.webp" alt="" width="560" height="560"></div>
+  <div class="cosa ancha" style="--w:30;--x:12;--y:33;--t:380ms;--v:-50deg"><img src="img/ensaladilla.webp" alt="" width="560" height="560"></div>
+  <img class="ramas" alt="" src="img/sombra.webp" width="1050" height="675">
+  <div class="mantelito"><div class="papel">
+    <h1 id="t-inicio"><span class="a">Tú pon la mesa.</span> <span class="b">De cocinar ya se ha encargado Lourdes.</span></h1>
+    <p>Comida casera para llevar en València. Raciones desde <b class="num" id="desde">2,50 €</b>.</p>
+    <div class="acciones"><a class="boton" href="#pizarra">Ver la pizarra</a><a class="llama" href="#donde">Cómo llegar</a></div>
+    <p class="estado" id="estado">Todos los días de 12:00 a 16:00</p>
+  </div></div>
+</section>
+
+<section class="hoy" id="pizarra" aria-labelledby="t-pizarra">
+  <div class="hoy-rejilla">
+    <div>
+      <div class="tablero"><div class="encerado" id="encerado">
+        <h2 id="t-pizarra"><span class="oculto">La pizarra del </span><span id="pizarra-dia">Sábado</span></h2>
+        <ul id="renglones"></ul>
+        <p class="y-mas">y más…</p>
+        <noscript><p class="y-mas">Llama al 960 69 12 27 y te decimos qué hay hoy.</p></noscript>
+      </div></div>
+      <p class="pie-tablero">La pizarra cambia cada día. Para saber qué hay hoy, llama al <a href="tel:+34960691227">960 69 12 27</a>.</p>
+    </div>
+    <div class="mi-mesa" id="mi-mesa">
+      <div class="redonda" id="redonda">
+        <img class="tapete" src="img/mesa.webp" alt="" width="1160" height="1160" loading="lazy">
+        <img class="cub" style="--w:5;--x:-16" src="img/tenedor.webp" alt="" width="150" height="600" loading="lazy">
+        <img class="cub" style="--w:5;--x:16" src="img/cuchillo.webp" alt="" width="150" height="600" loading="lazy">
+        <img class="llano" style="--w:30" src="img/platovacio.webp" alt="" width="560" height="560" loading="lazy">
+        <p class="pista">Toca un plato y te lo servimos aquí</p>
+        <img id="probar" style="--w:30" src="img/platovacio.webp" alt="" width="560" height="560" loading="lazy">
+        <div id="puestos"></div>
       </div>
-
-      <div id="pizarra">
-        <div class="pizarra">
-          <div class="pizarra-fondo">
-            <h2 class="pizarra-dia" id="pizarra-dia">Sábado</h2>
-            <ul class="pizarra-lineas" id="pizarra-lineas"></ul>
-            <p class="pizarra-mas">y más…</p>
-          </div>
-        </div>
-        <p class="pizarra-pie">Toca un plato para añadirlo a tu encargo. La pizarra cambia cada día: llama al <a href="tel:+34960691227">960 69 12 27</a> para saber qué hay hoy.</p>
-        <noscript><p class="pizarra-pie">Para ver la pizarra de hoy, llama al 960 69 12 27.</p></noscript>
-      </div>
+      <p class="cuenta-mesa" id="cuenta-mesa">Tu mesa está vacía</p>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="seccion" aria-labelledby="t-combos">
-    <div class="contenedor">
-      <h2 class="titulo" id="t-combos">Primero y segundo por <span id="combo-min">5,00 €</span></h2>
-      <p class="bajada">Un plato de cuchara y un segundo, hechos hoy, por menos de lo que cuesta un menú de bar. Tres combinaciones para no pensar.</p>
-      <div class="combos" id="combos"></div>
+<section class="parejas" id="parejas" aria-labelledby="t-parejas">
+  <h2 id="t-parejas">Primero y segundo por <span class="num" id="pareja-min">5 €</span></h2>
+  <div class="tira" id="tira"></div>
+</section>
+
+<section class="mostrador" id="casa" aria-labelledby="t-casa">
+  <div class="velo" id="velo" aria-hidden="true"></div>
+  <header>
+    <h2 id="t-casa">Los platos de la casa</h2>
+    <p>Salen según el mercado. Añádelos al encargo y te confirmamos si los hay ese día y a qué precio.</p>
+  </header>
+  <div class="carril" id="carril" tabindex="0" role="group" aria-label="Platos de la casa, desliza para verlos"></div>
+  <div class="mandos">
+    <ul id="indice"></ul>
+    <p class="cuantos" id="cuantos" aria-live="polite">1 de 6</p>
+    <div class="flechas">
+      <button type="button" id="antes" aria-label="Plato anterior"><svg aria-hidden="true"><use href="#i-izq"/></svg></button>
+      <button type="button" id="despues" aria-label="Plato siguiente"><svg aria-hidden="true"><use href="#i-der"/></svg></button>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="seccion casa" id="casa" aria-labelledby="t-casa">
-    <div class="contenedor">
-      <h2 class="titulo" id="t-casa">Los platos de la casa</h2>
-      <p class="bajada">Las especialidades de Lourdes, que van saliendo según el mercado. Añádelas a tu encargo y te confirmamos si las hay ese día y su precio.</p>
-      <div id="grupos"></div>
-      <p class="nota-carta">No todos los platos salen todos los días. Si quieres asegurarte uno, encárgalo con antelación o llama al <a href="tel:+34960691227">960 69 12 27</a>.</p>
-    </div>
-  </section>
+<section class="tambien" aria-labelledby="t-tambien">
+  <h2 id="t-tambien">Y otros días</h2>
+  <ul id="resto"></ul>
+</section>
 
-  <section class="seccion" aria-labelledby="t-dia">
-    <div class="contenedor">
-      <h2 class="titulo" id="t-dia">Aquí no hay carta fija. Hay mercado.</h2>
-      <p class="bajada">Lo que se escribe en la pizarra se decide cada mañana delante del género, no la semana anterior.</p>
-      <ol class="dia">
-        <li>
-          <p class="hora">a primera hora</p>
-          <h3>Lourdes va al mercado</h3>
-          <p>Compra producto fresco del día y, según lo que ve, decide qué se cocina hoy.</p>
-        </li>
-        <li>
-          <p class="hora">toda la mañana</p>
-          <h3>Se cocina aquí mismo</h3>
-          <p>Potajes y guisos a fuego lento, arroces, croquetas hechas a mano y pollos en el asador.</p>
-        </li>
-        <li>
-          <p class="hora">de 12:00 a 16:00</p>
-          <h3>Te lo llevas recién hecho</h3>
-          <p>A casa, a la oficina o al parque. Si lo encargas antes, te lo guardamos con tu nombre.</p>
-        </li>
+<section class="mercado" id="mercado" aria-labelledby="t-mercado">
+  <div class="fijo">
+    <div>
+      <h2 id="t-mercado">Aquí no hay carta fija. Hay mercado.</h2>
+      <ol class="pasos" id="pasos">
+        <li>A primera hora, Lourdes compra lo que ese día está bueno.</li>
+        <li>Con eso decide la pizarra y se pone a cocinar.</li>
+        <li>A las 12:00 abre y lo tienes recién hecho.</li>
       </ol>
     </div>
-  </section>
-
-  <section class="seccion encargo sobre-oscuro" id="encargo" aria-labelledby="t-encargo">
-    <div class="contenedor">
-      <div class="encargo-rejilla">
-        <div>
-          <h2 class="titulo" id="t-encargo">Encárgalo y no hagas cola</h2>
-          <p class="bajada">Dinos qué quieres y cuándo pasas. Lo apartamos con tu nombre y lo recoges en el momento.</p>
-          <ol class="pasos-encargo">
-            <li><span>1</span><p>Añade platos desde la pizarra o desde los platos de la casa.</p></li>
-            <li><span>2</span><p>Elige el día y la hora a la que pasarás.</p></li>
-            <li><span>3</span><p>Envía el encargo por WhatsApp. Te respondemos para confirmarlo.</p></li>
-          </ol>
-        </div>
-
-        <form class="tique" id="tique" novalidate>
-          <h3>Tu encargo</h3>
-          <p class="vacio" id="vacio">Todavía no has añadido nada. <a href="#pizarra">Elige tus platos en la pizarra</a>.</p>
-          <ul class="lineas" id="lineas"></ul>
-          <div id="totales" hidden>
-            <p class="total"><span>Total estimado</span><span id="total-importe">0,00 €</span></p>
-            <p class="total-nota" id="total-nota"></p>
-          </div>
-          <div class="campos">
-            <div class="campo">
-              <label for="nombre">Tu nombre</label>
-              <input id="nombre" name="nombre" autocomplete="given-name" enterkeyhint="next" required>
-              <span class="error" id="e-nombre" hidden>Escribe un nombre para apartar el encargo.</span>
-            </div>
-            <div class="campo">
-              <label for="dia">Día de recogida</label>
-              <input id="dia" name="dia" type="date" required>
-              <span class="error" id="e-dia" hidden></span>
-            </div>
-            <div class="campo ancho">
-              <label for="hora">Hora aproximada</label>
-              <input id="hora" name="hora" type="time" min="12:00" max="16:00">
-              <span class="ayuda">Opcional. Abrimos de 12:00 a 16:00.</span>
-              <span class="error" id="e-hora" hidden></span>
-            </div>
-            <div class="campo ancho">
-              <label for="notas">Algo que debamos saber</label>
-              <textarea id="notas" name="notas" placeholder="Alergias, sin sal, para cuántos sois…"></textarea>
-            </div>
-          </div>
-          <div class="enviar">
-            <button class="boton wa" type="submit">Preparar mensaje de WhatsApp</button>
-            <a class="boton hueco" href="tel:+34960691227">Encargar por teléfono</a>
-          </div>
-          <div class="vista" id="vista" hidden>
-            <h4>Así quedaría el mensaje</h4>
-            <pre id="vista-texto"></pre>
-            <a class="boton wa" id="vista-enlace" href="https://wa.me/" target="_blank" rel="noopener">Abrir en WhatsApp</a>
-            <small>En esta demo WhatsApp se abre sin destinatario. En la web definitiva iría directo al número del negocio.</small>
-          </div>
-          <p class="letra-pequena">Se abrirá WhatsApp con el mensaje ya escrito. El encargo queda hecho cuando te lo confirmamos. Los precios son los de la pizarra y pueden variar: el importe final se cobra en tienda.</p>
-          <p class="solo-lector" id="anuncio" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap"></p>
-        </form>
-      </div>
+    <div class="escena" id="escena" aria-hidden="true">
+      <img class="cz" src="img/cazuela_sofrito.webp" alt="" width="640" height="640" loading="lazy">
+      <img class="cz hecha" src="img/garbanzos.webp" alt="" width="560" height="560" loading="lazy">
+      <span class="vaho olla" id="vaho-olla"><i></i><i></i><i></i></span>
+      <img class="gen" style="--w:33;--x:31;--y:-30;--g:-24deg" data-queda src="img/m_berenjena.webp" alt="" width="500" height="333" loading="lazy">
+      <img class="gen" style="--w:30;--x:-33;--y:31;--g:18deg" data-queda src="img/m_calabacin.webp" alt="" width="480" height="256" loading="lazy">
+      <img class="gen" style="--w:22;--x:35;--y:33;--g:-20deg" data-queda src="img/m_judias.webp" alt="" width="360" height="229" loading="lazy">
+      <img class="gen" style="--w:28;--x:-32;--y:-26;--g:-20deg" src="img/m_espinacas.webp" alt="" width="460" height="411" loading="lazy">
+      <img class="gen" style="--w:19;--x:4;--y:-36;--g:30deg" src="img/m_garbanzos.webp" alt="" width="320" height="320" loading="lazy">
+      <img class="gen" style="--w:28;--x:-2;--y:36;--g:-9deg" src="img/m_zanahoria.webp" alt="" width="460" height="246" loading="lazy">
+      <img class="gen" style="--w:19;--x:-39;--y:2;--g:12deg" src="img/m_tomate.webp" alt="" width="300" height="300" loading="lazy">
+      <img class="gen" style="--w:22;--x:40;--y:-7;--g:0deg" src="img/m_cebolla.webp" alt="" width="340" height="340" loading="lazy">
+      <img class="gen" style="--w:18;--x:38;--y:13;--g:40deg" src="img/m_ajo.webp" alt="" width="280" height="280" loading="lazy">
+      <img class="gen" style="--w:21;--x:18;--y:-37;--g:10deg" src="img/m_patata.webp" alt="" width="320" height="290" loading="lazy">
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="seccion lourdes" id="lourdes" aria-labelledby="t-lourdes">
-    <div class="contenedor">
-      <figure>
-        <blockquote class="cita">«Es mi casa. Es la tuya.»</blockquote>
-        <figcaption class="cita-firma">Lourdes Rodríguez, cocinera</figcaption>
-      </figure>
-      <div class="historia">
-        <h2 class="titulo" id="t-lourdes">Volvió al local donde empezó, esta vez con su nombre en la puerta</h2>
-        <p>Lourdes entró a trabajar en este mismo local con 18 años, cuando era otra casa de comidas. Empezó atendiendo al público y llegaba antes de su hora solo para ver cómo se cocinaba.</p>
-        <p>Después pasó años en cocinas de restaurantes de València, donde le dejaron crear a su manera. Con todo lo aprendido volvió a Ramiro de Maeztu, 17 para abrir su propia cocina.</p>
-        <p>Su norma es sencilla: producto fresco comprado cada día, platos que cambian y el mismo cuidado en una ración para llevar que en un plato de restaurante. Y precios para venir a diario.</p>
-        <div class="avales">
-          <div class="aval">
-            <strong>4,6 de 5</strong>
-            <span>en <a href="https://www.google.com/maps/search/?api=1&query=La+cocina+de+Lur+Val%C3%A8ncia&query_place_id=ChIJYRwy7h5JYA0RtGr7r6kIUJc" target="_blank" rel="noopener">Google</a>, con 145 reseñas de clientes.</span>
-          </div>
-          <div class="aval">
-            <strong>En la prensa</strong>
-            <span>La revista gastronómica <a href="https://5barricas.valenciaplaza.com/cada-dia-lourdes-rodriguez-crea-el-milagro-gastronomico-de-lur/" target="_blank" rel="noopener">5barricas</a> le dedicó un reportaje.</span>
-          </div>
-          <div class="aval ancho">
-            <span>Lo que más repiten quienes opinan en Google: comida casera de verdad, raciones generosas, precios ajustados y el trato cercano de Lourdes.</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="lourdes" id="lourdes" aria-labelledby="t-lourdes">
+  <figure>
+    <blockquote><span>«Es mi casa.</span> <span>Es la tuya.»</span></blockquote>
+    <figcaption>Lourdes Rodríguez, cocinera</figcaption>
+  </figure>
+  <div class="historia">
+    <h2 id="t-lourdes">Volvió al local donde empezó, con su nombre en la puerta</h2>
+    <p>Lourdes entró a trabajar aquí con 18 años, cuando el local se llamaba La Pechuga. Empezó atendiendo al público y acabó en la cocina.</p>
+    <p>Después pasó once años en la cocina de la Taberna Jol, donde encontró su manera de guisar. Con todo eso volvió a Ramiro de Maeztu, 17, y abrió la suya.</p>
+    <p>La puntúan con un <a href="https://www.google.com/maps/search/?api=1&query=La+cocina+de+Lur+Val%C3%A8ncia&query_place_id=ChIJYRwy7h5JYA0RtGr7r6kIUJc" target="_blank" rel="noopener">4,6 sobre 5 en Google</a>, con más de 140 reseñas, y la revista <a href="https://5barricas.valenciaplaza.com/cada-dia-lourdes-rodriguez-crea-el-milagro-gastronomico-de-lur/" target="_blank" rel="noopener">5barricas</a> le dedicó un reportaje.</p>
+  </div>
+</section>
 
-  <section class="seccion donde" id="donde" aria-labelledby="t-donde">
-    <div class="contenedor">
-      <div>
-        <h2 class="titulo" id="t-donde">Pásate a por la comida</h2>
-        <dl class="datos">
-          <div>
-            <dt>dónde</dt>
-            <dd>Carrer de Ramiro de Maeztu, 17<br>46022 València (Camins al Grau)</dd>
-          </div>
-          <div>
-            <dt>cuándo</dt>
-            <dd>Todos los días, de 12:00 a 16:00.</dd>
-          </div>
-          <div>
-            <dt>teléfono</dt>
-            <dd><a href="tel:+34960691227">960 69 12 27</a><br><a href="tel:+34646918014">646 91 80 14</a></dd>
-          </div>
-        </dl>
-        <div class="acciones">
-          <a class="boton" href="https://www.google.com/maps/dir/?api=1&destination=La+cocina+de+Lur%2C+Carrer+de+Ramiro+de+Maeztu+17%2C+Val%C3%A8ncia&destination_place_id=ChIJYRwy7h5JYA0RtGr7r6kIUJc" target="_blank" rel="noopener">Cómo llegar</a>
-          <a class="boton hueco" href="tel:+34960691227">Llamar</a>
-        </div>
-      </div>
-      <div class="mapa" id="mapa">
-        <div class="mapa-portada">
-          <span class="chincheta" aria-hidden="true"></span>
-          <strong>Ramiro de Maeztu, 17</strong>
-          <span>46022 València</span>
-          <a class="boton" href="https://www.google.com/maps/search/?api=1&query=La+cocina+de+Lur+Val%C3%A8ncia&query_place_id=ChIJYRwy7h5JYA0RtGr7r6kIUJc" target="_blank" rel="noopener">Abrir en Google Maps</a>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="encargo" id="encargo" aria-labelledby="t-encargo">
+  <div class="intro">
+    <h2 id="t-encargo">Encárgalo y no hagas cola</h2>
+    <p>Dinos qué quieres y cuándo pasas. Lo apartamos con tu nombre y solo tienes que recogerlo.</p>
+    <p class="globo" id="globo"></p>
+    <p class="globo-pie">Así le llegaría a Lourdes. En esta propuesta, WhatsApp se abre sin destinatario.</p>
+  </div>
+  <form class="tique" id="tique" novalidate>
+    <h3>Tu encargo</h3>
+    <p class="vacio" id="vacio">Aún no has añadido nada. <a href="#pizarra">Elige en la pizarra</a>.</p>
+    <ul class="lineas" id="lineas"></ul>
+    <div id="totales" hidden><p class="suma"><span>Total</span><b class="num" id="total">0,00 €</b></p><p class="suma-nota" id="total-nota"></p></div>
+    <p class="error" id="e-platos" hidden>Añade al menos un plato antes de enviarlo.</p>
+    <fieldset class="campo"><legend>¿Qué día pasas?</legend><div class="dias" id="dias"></div><p class="error" id="e-dia" hidden>Elige el día de recogida.</p></fieldset>
+    <div class="campo"><label for="hora">¿A qué hora?</label><select id="hora" name="hora"></select></div>
+    <div class="campo"><label for="nombre">¿A nombre de quién?</label><input type="text" id="nombre" name="nombre" autocomplete="given-name" maxlength="60" aria-describedby="e-nombre"><p class="error" id="e-nombre" hidden>Escribe un nombre para apartarlo.</p></div>
+    <div class="campo"><label for="notas">¿Algo que debamos saber?</label><textarea id="notas" name="notas" maxlength="400" placeholder="Alergias, sin sal, cuántos sois…"></textarea></div>
+    <a class="boton" id="enviar" href="https://wa.me/" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+    <p class="menuda">Es una propuesta: WhatsApp se abre con el mensaje escrito, pero sin destinatario. ¿Prefieres hablarlo? Llama al <a href="tel:+34960691227">960 69 12 27</a>.</p>
+  </form>
+</section>
+
+<section class="donde" id="donde" aria-labelledby="t-donde">
+  <div class="plano-caja"><svg class="plano" viewBox="-810 -440 1500 860" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Plano de la zona: el local está en Ramiro de Maeztu, 17, entre la avenida del Puerto y la calle del Doctor Manuel Candela"><path d="M113 -95L146 -81L123 -16L87 -27L113 -95ZM-73 499L-65 502L-38 512L-12 522L13 531L27 536L19 556L11 577L-2 614L-10 611L-43 598L-49 596L-88 581L-102 576L-89 540L-80 518L-73 499ZM1 379L-7 399L-18 429L-21 435L-29 457L-31 461L-31 463L-21 469L1 477L4 478L10 480L16 483L19 482L24 472L50 401L52 398L49 397L26 388L19 386L1 379ZM-3 -417L54 -395L58 -404L0 -427L-3 -418L-3 -417ZM-82 402L-78 391L-56 400L-60 410L-76 404L-82 402ZM-53 -406L-66 -411L-72 -413L-88 -419L-95 -422L-110 -427L-118 -430L-133 -436L-136 -437L-152 -443L-155 -444L-171 -450L-255 -483L-259 -484L-262 -487L-263 -492L-262 -497L-259 -501L-255 -502L-251 -503L-248 -502L-245 -501L-194 -481L-196 -475L-166 -463L-164 -469L-148 -463L-145 -462L-129 -456L-126 -455L-111 -449L-103 -446L-88 -440L-81 -438L-65 -432L-58 -429L-46 -425L-47 -418L-49 -411L-51 -407L-53 -406ZM81 -410L80 -414L81 -417L94 -451L96 -456L109 -490L113 -492L161 -474L163 -469L150 -435L148 -430L136 -396L133 -393L81 -410ZM225 -580L210 -540L208 -535L191 -490L205 -485L214 -505L218 -517L240 -574L237 -576L228 -579L225 -580ZM126 -368L88 -382L92 -392L130 -378L126 -368ZM130 -367L184 -347L188 -356L133 -376L130 -367ZM189 -345L259 -319L263 -328L193 -354L189 -345ZM255 -498L283 -487L291 -509L263 -519L255 -498ZM367 -458L362 -445L363 -442L397 -429L399 -430L412 -462L407 -464L420 -497L408 -502L386 -510L382 -500L381 -497L380 -494L368 -462L367 -458ZM315 -475L323 -471L326 -475L328 -481L332 -492L323 -497L320 -493L318 -487L315 -477L315 -475ZM-249 381L-253 378L-255 375L-255 372L-253 366L-240 325L-239 321L-237 316L-236 314L-232 313L-224 315L-217 318L-207 322L-197 326L-183 332L-181 334L-182 338L-186 349L-196 374L-199 382L-203 393L-205 395L-208 396L-219 392L-221 391L-245 382L-249 381ZM-278 393L-287 390L-278 362L-263 316L-253 284L-245 287L-255 318L-269 365L-278 393ZM35 357L31 355L3 345L2 349L-0 354L19 362L31 366L33 361L35 357ZM113 454L98 494L103 496L107 497L111 495L113 491L115 489L123 467L124 462L122 458L119 456L113 454Z" fill="#9cc58c"/><g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><path d="M-52 -455L-8 -590L-14 -592L-17 -594L-21 -598L-22 -601L-26 -609M-176 -449L-172 -460L-171 -462L-169 -473L-149 -523M-149 -523L-144 -521L-135 -518L-66 -492M-166 -552L-164 -547L-165 -543L-189 -483M-399 212L-392 193M569 -187L580 -182L616 -169L652 -155L670 -148L677 -146L683 -143M290 -345L295 -343L300 -341L300 -338L299 -325L292 -281L285 -221L281 -222L281 -220M297 90L316 42L334 -6L295 -20M-40 155L15 171L22 147L-34 132L-40 155M452 -406L445 -408L428 -415L404 -424L399 -426L358 -441L335 -450L330 -452M135 -388L152 -431L168 -471M193 291L160 279L150 275L145 273L95 254M-76 495L-108 575L-111 583M595 96L591 95L582 93L585 75L589 75L590 66L591 56L593 47L590 47L593 28L602 29L606 30L608 14L590 12L588 13L585 21L585 24L581 31L578 39L578 42L574 49L572 57L571 60L568 66L565 74L564 77L561 84L558 92L558 95L554 101L556 105L563 106L566 105L574 107L581 108L585 107L593 109L594 104L594 100L595 96M-59 458L-36 467L20 488L43 497M58 396L41 441L22 489M119 414L105 449L97 471L88 493L73 534L70 542M-36 467L-18 418L-1 374M390 308L418 237M102 -101L215 -59M495 204L499 206L504 207M480 244L484 245L488 247M203 -28L252 -9L279 -83L232 -101M368 -184L397 -262M-286 -488L-281 -489L-274 -487L-243 -475L-220 -466L-198 -458L-176 -449L-170 -447L-155 -441L-136 -434L-115 -426L-105 -422L-92 -418L-70 -409L-65 -408L-51 -403M-359 63L-380 56L-389 53L-394 52L-398 50L-400 54L-400 58L-402 60L-402 63L-406 73L-408 79L-408 82L-411 87L-417 100L-376 114L-372 101L-359 63M-206 -24L-215 -27L-218 -24L-219 -21L-221 -14L-221 -12L-223 -9L-226 -4L-227 -1L-228 2L-228 4L-223 8L-224 13L-221 13L-218 14L-215 16L-212 17L-208 19L-205 19L-201 20L-197 23L-194 24L-190 26L-187 26L-185 17L-176 -7L-180 -10L-183 -12L-206 -24M-444 263L-420 270M-464 317L-440 325M-365 45L-352 50L-335 7L-350 2L-357 25L-360 30L-361 33L-364 44L-365 45M-393 -33L-331 -13L-335 7L-350 2L-394 -15L-399 -15L-398 -18L-393 -33M-85 -342L-83 -350L-65 -408M-177 -427L-170 -447M518 -39L514 -29L513 -25L511 -19L498 16L550 34M542 121L542 116L545 110L555 103L558 101L590 18L589 14L583 3L573 -1" stroke-width="6"/><path d="M-828 -248L-807 -255L-801 -257L-797 -258L-793 -257L-787 -255L-783 -253L-770 -248L-708 -226L-618 -192L-612 -190L-598 -185L-594 -183L-586 -180M-311 -505L-314 -509L-317 -512L-321 -514L-387 -540L-420 -553L-430 -556L-441 -560M-332 -364L-329 -373L-325 -385L-311 -420L-308 -427L-296 -458M-308 -427L-298 -423L-203 -388L-193 -384L-134 -361L-129 -359L-122 -356L-85 -342L-75 -338L-62 -334M-145 -295L-143 -299L-125 -350L-122 -356M-586 -180L-509 -151L-502 -148L-495 -145L-306 -74M-472 -223L-500 -155L-502 -148L-506 -138L-525 -85L-592 91L-597 102M-450 -280L-454 -270L-455 -268L-462 -248L-469 -230L-472 -223L-403 -196L-380 -254M-239 -268L-429 -338L-513 -370M93 -75L-19 -118L-95 -147L-103 -150L-114 -153L-120 -154L-130 -158L-164 -171L-207 -188L-259 -208M-403 -196L-279 -149M-207 -188L-247 -62L-248 -52M-325 -15L-330 -16L-388 -36L-525 -85L-611 -114M-471 150L-468 141L-451 97M-546 121L-543 112L-527 69L-521 65L-486 78M-392 180L-389 171L-387 167L-381 148L-377 138L-370 118L-365 103L-353 67L-348 51L-325 -15L-306 -74M-305 430L-463 383L-488 376L-527 364M-550 174L-604 316L-657 453L-661 463M-567 350L-505 186L-500 171L-495 158L-490 143M-464 195L-527 364L-534 382M-488 376L-464 317L-444 263L-422 206M-516 523L-485 440L-482 430L-463 383L-440 325L-420 270L-401 223L-400 218L-399 212M-296 -458L-295 -465L-295 -471L-296 -475L-297 -479L-299 -483L-301 -487L-306 -495M72 -405L67 -402L64 -396L63 -391L63 -388L65 -385L68 -383L72 -382L76 -381L80 -384L81 -387L83 -393L84 -396L82 -401L72 -405M78 -382L85 -379L126 -363L185 -342L194 -338L264 -313L268 -311L278 -307M283 -325L275 -328L270 -330L192 -360L133 -382L91 -397L82 -401M70 -404L61 -408L-0 -431L-13 -436M366 -546L362 -534L361 -532L332 -458L330 -452L323 -433L320 -424L316 -415L312 -405L290 -345L286 -334L283 -325M348 -304L350 -301L353 -300L434 -269L436 -268L445 -270M559 -191L557 -193L555 -195L466 -227L459 -230M459 -230L438 -238L433 -239M445 -270L466 -263L471 -262M553 370L447 329M1054 375L1044 374L1031 367L995 354L982 349L973 344L923 314L918 312L913 310L907 310L902 311L897 313L891 315L887 317L882 317L877 316L861 310L839 301L810 289L799 285L720 256L611 216L504 176L494 172L424 146L414 144L404 141L397 140L394 143L390 148M390 148L397 148L400 148L404 148L408 149L491 180L501 184L608 226L706 261L716 265L795 295L806 300L872 324L877 327L880 330L882 333L884 336L886 341L888 346L891 350L895 354L908 358L960 365L964 367L1018 387L1022 389L1029 391L1034 394L1037 400L1037 405L1037 411M580 300L474 259L418 237L363 217L304 194L298 192L295 191L272 183L266 180L264 179L195 152L142 132L42 93M-20 322L-18 313L20 173L22 167L28 145L42 93L58 31L60 24L61 21L72 -21L93 -75L102 -101L129 -169L132 -176L137 -188L139 -194L159 -243L162 -251L164 -258L167 -265L170 -274L182 -306L185 -312L192 -332L194 -338M308 118L303 110L295 103L293 100L281 93L255 82L183 56L177 56L170 57M221 81L279 104L284 106L288 109L291 111L297 120M356 -179L353 -172L335 -125L332 -117M255 82L257 78L258 75L273 36L295 -20L323 -96L326 -104M245 -135L242 -127L232 -101L215 -59L214 -56L203 -28L189 6L173 46L171 50L170 57L170 62L142 132L115 202L95 254L61 340L56 352M13 -220L11 -213L-19 -118L-41 -47L-54 -7L-55 -3L-58 5L-89 111L-122 221L-124 227L-136 265L-140 277M353 -406L353 -401L352 -396L348 -387L333 -346L330 -343L327 -345L344 -389L348 -399L350 -402L353 -406M384 -400L380 -391L373 -370L368 -360L362 -342L360 -335M43 -294L46 -301L53 -321L57 -333L72 -372L76 -381M63 -387L59 -377L52 -356L45 -338L41 -327L33 -306L30 -300M72 -405L72 -410L73 -413L84 -442L96 -473L106 -499L109 -506M212 -465L211 -468L210 -471L210 -475L212 -478L220 -499L226 -515L241 -553L249 -574L250 -577L255 -589M230 -598L225 -586L224 -583L210 -545L207 -538L189 -487L187 -483L185 -481L182 -479L178 -479M441 -378L444 -387L452 -406L464 -439M170 -274L163 -277L149 -282L145 -284L138 -289L134 -291L60 -318L53 -321M273 36L194 7L189 6L180 5L72 -21L-41 -47M-88 297L-85 287L-47 156L-46 153L-38 126L-6 16M-89 111L-38 126L28 145M22 167L115 202M107 371L110 362L112 359L145 273L165 223L195 152L216 93L220 85L221 81M389 479L393 470L393 467L420 399L447 329L474 259L480 244L495 204L501 184L504 176L505 170L506 167L526 116L573 -1L576 -8L579 -15L582 -24L584 -29L585 -32L604 -80L607 -87M641 135L631 131L599 127L542 121L535 119L526 116M599 127L600 120L627 47M390 148L363 217L341 277L337 288L332 298L310 357L283 425L282 427L279 437M241 331L250 334L254 336L310 357L420 399M204 408L208 406L212 404L214 402L216 399L221 383L237 341L241 331L244 324L265 269L268 262L271 254L292 200L295 191L297 184L310 151L313 141M471 -262L479 -259L568 -227L572 -227M-126 282L-130 293L-135 307L-137 312L-140 319L-148 341L-187 444L-223 540L-239 583L-252 618L-257 630M-296 401L-281 406L-276 408L-269 411L-197 439L-187 444M-27 353L-32 363L-76 478L-78 485M-98 478L-78 485M40 531L44 522L68 457L82 422L87 409L88 406L91 398M56 352L48 361L40 369L34 376M-8 360L-1 342L3 331M279 437L275 445L266 468L266 476L264 485L222 594L169 731L154 774L152 781L151 789L150 794L149 798L136 844L132 860L119 906L115 922M220 951L225 935L237 889L242 874L255 826L256 823L258 814L278 764L325 641L327 635L330 628L366 534L368 529L382 494L386 487L389 479M-223 540L-135 574L-98 478M-187 444L-98 478M291 131L287 142L274 176L272 183L269 191L248 245L245 253L242 261L221 315L214 333L193 390L192 393L191 397L192 403M165 223L236 250L245 253L268 262L277 265L322 282L337 288L352 294L390 308L447 329M318 128L322 126L326 127L354 136L383 147L387 148L390 148M572 -227L575 -228L577 -234L583 -249L598 -289L604 -304L608 -316M532 -115L535 -123L560 -186L559 -191M264 -313L267 -321L270 -330M283 -325L278 -307M882 -211L873 -214L796 -244L788 -247L778 -251L725 -272L713 -277L698 -282L686 -287L649 -300L615 -313L608 -316L604 -317L559 -334L514 -351L506 -354M506 -354L489 -361L481 -364M278 -307L271 -288L266 -287L263 -287L259 -287L256 -287L253 -287L251 -287L185 -312M332 -458L323 -461L288 -474L224 -498L220 -499M41 -327L36 -329L-3 -344M52 -356L47 -358L6 -373M189 -487L189 -484L190 -482L205 -476L208 -476L212 -478M-412 -381L-429 -338L-450 -280M-78 485L32 527L40 531L48 534L70 542L124 563L135 567M-19 -419L-7 -414L55 -391L63 -388M-47 -328L-35 -323L30 -300L43 -294L52 -291L152 -254L162 -251L170 -247L237 -223L349 -182L356 -179L362 -177L394 -165L404 -162M-62 -334L-54 -331L-47 -328M368 -360L383 -354L411 -344L415 -355L373 -370M360 -335L369 -331L374 -330L401 -319L397 -308M292 135L293 138L296 141L299 143L303 144L306 144L310 143L313 141L316 138L317 135L318 132L318 128L316 125L314 122L311 120L308 118L304 118L300 119L297 120L295 122L293 125L292 128L291 131L292 135M-485 440L-336 495L-326 499M481 -364L474 -367L471 -368L441 -378L431 -382L384 -400L355 -411L327 -421L320 -424L309 -429L305 -430L216 -464L212 -465L202 -468L185 -476L178 -479L170 -483L147 -492L113 -505L109 -506L70 -522L46 -531L31 -537L20 -540M202 -468L199 -460L185 -423M374 -330L376 -336L383 -354M-306 -74L-303 -82L-279 -149L-259 -208M-259 -208L-380 -254L-450 -280L-528 -308L-536 -311L-544 -314M-259 -208L-239 -268L-224 -310M-306 -74L-248 -52L-174 -24L-170 -22L-162 -20L-152 -17L-146 -16M216 93L268 113L271 114L275 117L279 118L283 120L285 122L292 128M317 135L322 134L325 135L351 144L354 136M404 -162L421 -156L430 -152M430 -152L438 -149L524 -118L532 -115L607 -87L619 -83L645 -73L700 -53L711 -48L736 -39L798 -16L808 -12M-279 -506L-273 -521M-306 -495L-311 -505M-296 -458L-286 -488L-283 -494L-279 -506M170 62L180 66L221 81M28 -228L24 -228L21 -228L17 -227L14 -224L13 -220M353 -406L355 -411M360 -335L349 -307L348 -304" stroke-width="13"/><path d="M-84 -272L-89 -273L-94 -274L-145 -295L-322 -361L-332 -364L-453 -410L-457 -413L-462 -417L-464 -422M-464 -422L-461 -428L-457 -431L-452 -434L-325 -487L-306 -495M-480 -407L-467 -401L-412 -381L-337 -352L-327 -349L-224 -310L-101 -263L-98 -262L-93 -259L-89 -255M456 -60L518 -39L569 -19L579 -15L589 -12L644 9L673 19L683 23L770 55L780 59L792 64L797 66L803 68L844 84L955 126L963 129L971 132L974 134L1054 164M421 -128L426 -142L430 -152L433 -161L456 -220L459 -230L471 -262L474 -268L503 -345L506 -354L510 -365L546 -461L549 -464L560 -472M517 -489L522 -474L521 -470L485 -375L481 -364L477 -355L448 -276L445 -270L433 -239L430 -230L408 -172L404 -162L400 -153L395 -139M190 438L190 435L190 432L196 417L198 413L200 410L204 408M73 756L80 735L91 706L142 570L188 451L189 447L189 441L190 438M192 403L191 410L190 415L185 426L185 429L183 435L181 443L179 447L135 567M-27 353L-48 345L-56 342L-73 336L-86 332L-137 312L-227 278L-234 275M190 438L183 435L179 432L176 431L91 398L75 391L47 381L42 379L34 376L30 374L-8 360L-19 356L-27 353M-254 267L-293 251M-234 275L-240 273L-254 267M-293 251L-399 212L-422 206L-464 195L-505 186L-550 174L-606 162L-701 138L-706 135L-714 132L-718 130L-812 94L-827 89L-843 83L-935 47L-977 31L-982 30L-990 27L-995 25L-999 24L-1011 19M-70 -249L-67 -249L-64 -249L-58 -246L13 -220L23 -216L132 -176L141 -173L235 -139L245 -135L254 -132L317 -108L321 -107M966 119L959 117L806 59L799 56L794 55L783 51L773 47L686 14L676 10L592 -20L582 -24L572 -28L454 -70L444 -76L438 -81L433 -88L428 -98L422 -111L420 -115L418 -118L416 -120L412 -123L402 -126L397 -127L391 -127L386 -126L381 -123L359 -112L348 -112L332 -117L326 -120M790 694L773 692L767 692L657 682L570 648L472 597L437 576L366 534L325 510L266 476L196 442L190 438M-273 -521L-284 -516L-302 -509L-311 -505M-279 -506L-254 -516L-166 -552L-136 -564L-106 -577L-101 -579L-89 -584M-306 -495L-290 -501L-279 -506M-311 -505L-316 -502L-321 -500L-332 -495L-457 -445L-471 -441M326 -120L322 -121L258 -144L249 -147L239 -151L145 -185L137 -188L28 -228L-54 -259L-60 -261L-63 -263L-65 -265M321 -107L326 -104L337 -102L352 -101L382 -114L387 -115L391 -115L396 -115L404 -112L409 -109L413 -105L417 -101L431 -78L440 -68L456 -60" stroke-width="18"/><path d="M-254 267L-258 281L-292 391L-296 401L-305 430L-322 483L-323 486L-326 499L-350 572L-357 591L-360 601L-362 607L-393 704L-407 752L-408 754L-411 761L-415 767M-70 -249L-67 -258L-65 -265M-88 -253L-91 -242L-113 -174L-115 -168L-120 -154L-124 -141L-157 -39L-158 -35L-160 -28L-162 -20L-166 -7L-180 31L-238 215L-239 220L-240 223L-244 237L-250 257L-252 261L-254 267M-234 275L-230 262L-229 258L-227 249L-226 244M-682 70L-674 51L-673 47L-611 -114L-597 -150L-595 -155L-586 -180L-551 -271L-550 -275L-536 -311L-529 -329L-513 -370M-65 -267L-64 -273L-62 -280L-51 -315L-47 -328M-65 -267L-69 -271L-73 -272L-75 -273L-80 -274L-83 -274M-291 219L-260 231L-256 232L-244 237L-232 242L-226 244L-213 249L-154 271L-150 273L-140 277L-126 282L-88 297L-20 322L-17 324L-14 325L3 331L39 345L42 346L56 352L90 365L94 366L107 371L113 373L116 374L170 395L176 398L185 401L192 403L204 408L218 413L260 429L265 431L279 437L375 474L378 475L389 479L475 512L483 515L486 516L498 521L590 556L594 557L603 561L677 589L680 590L692 595L774 626L814 641L819 643L823 645L842 652M-84 -272L-87 -262L-89 -255M-88 -253L-86 -251L-82 -248L-79 -247L-75 -247L-72 -248M-89 -255L-88 -253M-28 -441L-33 -426M-19 -419L-13 -436M30 -624L24 -604L5 -545L-1 -526L-24 -454L-28 -441M-13 -436L-9 -448L14 -521L20 -540M-33 -426L-37 -413L-58 -347L-62 -334M-689 67L-682 70L-669 75L-597 102L-546 121L-543 123L-539 124L-490 143L-471 150L-392 180L-382 184L-378 186L-300 215L-291 219M-72 -248L-70 -249M-83 -274L-84 -272M-65 -265L-65 -267M-552 -293L-558 -278L-584 -210L-594 -183L-603 -158L-612 -136L-679 41L-681 44L-682 48L-689 67M-336 599L-330 579L-306 503L-305 499L-276 408L-272 397L-238 286L-234 275M-226 244L-225 236L-224 229L-222 225L-152 2L-151 -3L-146 -16M-146 -16L-143 -25L-142 -30L-109 -132L-107 -136L-103 -150M-103 -150L-99 -163L-76 -235L-74 -243L-72 -248M-47 -328L-43 -342L-22 -407L-19 -419M-62 -334L-66 -320L-79 -284L-83 -274" stroke-width="26"/><path d="M-146 -16L-137 -15L-58 5L-6 16L58 31L131 48L146 53L170 62" stroke="#ffc438" stroke-width="17"/></g><path id="r1" d="M-330 204L200 407" fill="none"/><text class="rot g" dy="4.6"><textPath href="#r1">Avinguda del Port</textPath></text><path id="r1b" d="M330 456L700 598" fill="none"/><text class="rot g" dy="4.6"><textPath href="#r1b">Avinguda del Port</textPath></text><path id="r2" d="M-214 206L-103 -150" fill="none"/><text class="rot " dy="4.6"><textPath href="#r2">C. del Doctor Manuel Candela</textPath></text><path id="r3" d="M48 31L172 62" fill="none"/><text class="rot l" dy="4.6"><textPath href="#r3">Ramiro de Maeztu</textPath></text><path id="r5" d="M-40 -246L326 -113" fill="none"/><text class="rot g" dy="4.6"><textPath href="#r5">C. dels Sants Just i Pastor</textPath></text><path id="r6" d="M470 -58L900 104" fill="none"/><text class="rot g" dy="4.6"><textPath href="#r6">C. dels Sants Just i Pastor</textPath></text><g transform="translate(466 -12)"><circle r="15" fill="#d03a22"/><path d="M-7 6V-6l7 7 7-7V6" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><text class="met" x="22" y="6">Ayora</text></g><g transform="translate(-167 -294)"><circle r="15" fill="#d03a22"/><path d="M-7 6V-6l7 7 7-7V6" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><text class="met" x="22" y="6">Amistat</text></g></svg><div class="chapa"><img src="img/croquetas.webp" alt="" width="560" height="560" loading="lazy"></div></div>
+  <div class="persiana" id="persiana" aria-hidden="true"><div class="lamas"><span class="rotulo">La Cocina de Lur</span><p id="persiana-texto">De 12:00 a 16:00</p></div></div>
+  <div class="ficha">
+    <h2 id="t-donde">Pásate a por la comida</h2>
+    <dl>
+      <div><dt>Dónde</dt><dd>Carrer de Ramiro de Maeztu, 17<br>46022 València</dd></div>
+      <div><dt>Horario</dt><dd>Todos los días, de 12:00 a 16:00</dd></div>
+      <div><dt>Metro</dt><dd>Amistat y Ayora</dd></div>
+      <div><dt>Teléfono</dt><dd><a href="tel:+34960691227">960 69 12 27</a>, <a href="tel:+34646918014">646 91 80 14</a></dd></div>
+    </dl>
+    <a class="boton" href="https://www.google.com/maps/dir/?api=1&destination=La+cocina+de+Lur%2C+Carrer+de+Ramiro+de+Maeztu+17%2C+Val%C3%A8ncia&destination_place_id=ChIJYRwy7h5JYA0RtGr7r6kIUJc" target="_blank" rel="noopener">Cómo llegar</a>
+  </div>
+  <a class="osm" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a>
+</section>
 </main>
 
-<footer class="pie">
-  <div class="contenedor">
-    <p><strong>La Cocina de Lur</strong><br>Comidas preparadas para llevar</p>
-    <p>C/ Ramiro de Maeztu, 17, 46022 València<br><a href="tel:+34960691227">960 69 12 27</a></p>
-    <p><a href="https://www.google.com/maps/search/?api=1&query=La+cocina+de+Lur+Val%C3%A8ncia&query_place_id=ChIJYRwy7h5JYA0RtGr7r6kIUJc" target="_blank" rel="noopener">Google Maps</a><br><a href="https://www.facebook.com/p/La-Cocina-de-Lur-100063547122011/" target="_blank" rel="noopener">Facebook</a></p>
-  </div>
+<footer class="final">
+  <a class="marca" href="#inicio">La Cocina de Lur</a>
+  <a href="https://www.facebook.com/p/La-Cocina-de-Lur-100063547122011/" target="_blank" rel="noopener">Facebook</a>
+  <a href="https://www.google.com/maps/search/?api=1&query=La+cocina+de+Lur+Val%C3%A8ncia&query_place_id=ChIJYRwy7h5JYA0RtGr7r6kIUJc" target="_blank" rel="noopener">Google Maps</a>
+  <p>Los platos de esta página son ilustraciones. Los de verdad saben mejor.</p>
 </footer>
 
-<a class="boton sol aviso-encargo" id="aviso" href="#encargo" hidden>Ver mi encargo</a>
+<a class="bandeja fuera" id="bandeja" href="#encargo"><span class="pila" id="pila" aria-hidden="true"></span><span class="t"><b id="b-cuantas"></b><span class="num" id="b-precio"></span></span><span class="ir">Ver encargo</span></a>
+<p class="oculto" id="anuncio" aria-live="polite"></p>
 
-<nav class="barra-movil" aria-label="Accesos rápidos">
-  <a href="tel:+34960691227">Llamar</a>
-  <a class="principal" href="#encargo" id="barra-encargo">Mi encargo</a>
-  <a href="https://www.google.com/maps/dir/?api=1&destination=La+cocina+de+Lur%2C+Carrer+de+Ramiro+de+Maeztu+17%2C+Val%C3%A8ncia&destination_place_id=ChIJYRwy7h5JYA0RtGr7r6kIUJc" target="_blank" rel="noopener">Cómo llegar</a>
-</nav>
-
-<script>
-/* =====================================================================
-   CONFIGURACIÓN. Todo lo que cambia en el día a día está aquí arriba.
-   ===================================================================== */
-const ZONA = "Europe/Madrid";
-
-// Horario por día, de domingo (0) a sábado (6). Para un día de cierre, pon null.
-const HORARIO = [
-  ["12:00","16:00"], // domingo
-  ["12:00","16:00"], // lunes
-  ["12:00","16:00"], // martes
-  ["12:00","16:00"], // miércoles (Facebook decía que cerraban; Google dice abierto)
-  ["12:00","16:00"], // jueves
-  ["12:00","16:00"], // viernes
-  ["12:00","16:00"]  // sábado
-];
-
-// LA PIZARRA. Copiada de la foto de la pizarra del local (un sábado).
-// Para actualizarla: cambia "dia" y la lista de platos con su precio en euros.
-const PIZARRA = {
-  dia: "Sábado",
-  platos: [
-    { id:"pz-potaje",     nombre:"Potaje de garbanzos",     precio:2.50 },
-    { id:"pz-lentejas",   nombre:"Lentejas",                precio:2.50 },
-    { id:"pz-macarrones", nombre:"Macarrones con verduras", precio:2.50 },
-    { id:"pz-sanjacobos", nombre:"San Jacobos",   uds:2,    precio:2.50 },
-    { id:"pz-rusos",      nombre:"Filetes rusos", uds:2,    precio:2.50 },
-    { id:"pz-alitas",     nombre:"Alitas",                  precio:2.50 },
-    { id:"pz-pollo",      nombre:"Pollo al horno",          precio:2.50 },
-    { id:"pz-huevos",     nombre:"Huevos rotos",            precio:2.50 },
-    { id:"pz-merluza",    nombre:"Filetes de merluza", uds:2, precio:3.00 },
-    { id:"pz-sepia",      nombre:"Sepia",                   precio:4.00 },
-    { id:"pz-chipiron",   nombre:"Chipirón",                precio:4.00 }
-  ]
-};
-
-// Combinaciones de primero y segundo (ids de la pizarra). Si un plato ya no está, la combinación no se muestra.
-const COMBOS = [
-  ["pz-lentejas","pz-sanjacobos"],
-  ["pz-potaje","pz-pollo"],
-  ["pz-macarrones","pz-merluza"]
-];
-
-// Platos de la casa: sin precio fijo, se confirma al encargar.
-const CASA = [
-  { titulo:"Croquetas", nota:"la especialidad de la casa", platos:[
-    { id:"cr-morcilla", nombre:"Croquetas de morcilla de Burgos con pimientos del piquillo", detalle:"Las que más vuelan del mostrador.", comida:"croqueta", cartel:"las de Lourdes" },
-    { id:"cr-pate", nombre:"Croquetas de paté con frutos secos", detalle:"Cremosas por dentro, con el crujiente del fruto seco.", comida:"croqueta", cartel:"pruébalas" },
-    { id:"cr-bacon", nombre:"Croquetas de bacon con queso de cabra", detalle:"Para quien las quiere con carácter.", comida:"croqueta", cartel:"recién fritas" }
-  ]},
-  { titulo:"Arroces", nota:"mejor por encargo", platos:[
-    { id:"ar-paella", nombre:"Paella valenciana", detalle:"La de siempre, hecha en el día.", comida:"arroz", cartel:"valenciana" },
-    { id:"ar-horno", nombre:"Arroz al horno", detalle:"De los platos más celebrados en las reseñas.", comida:"horno", cartel:"al horno" },
-    { id:"ar-habas", nombre:"Arroz de habas con blanco y negro", detalle:"Con habas tiernas y embutido de la tierra.", comida:"arroz", cartel:"de la tierra" },
-    { id:"ar-costra", nombre:"Arroz en costra", detalle:"Al horno, con su costra de huevo dorada.", comida:"costra", cartel:"con su costra" }
-  ]},
-  { titulo:"Para picar", nota:"para abrir boca", platos:[
-    { id:"pi-rosa", nombre:"Ensaladilla rosa", detalle:"La ensaladilla de la casa. No se parece a ninguna otra.", comida:"rosa", cartel:"la rosa" },
-    { id:"pi-pulpo", nombre:"Ensaladilla de pulpo", detalle:"Fresca y con buen pulpo.", comida:"pulpo", cartel:"con pulpo" },
-    { id:"pi-camembert", nombre:"Queso camembert frito con mermelada de frambuesa", detalle:"Crujiente por fuera y fundido por dentro.", comida:"queso", cartel:"fundido" },
-    { id:"pi-pepito-morcilla", nombre:"Pepitos de morcilla con manzana", detalle:"Dulce y salado en dos bocados.", comida:"pepito", cartel:"morcilla y manzana" },
-    { id:"pi-pepito-espinacas", nombre:"Pepitos de espinacas con queso de cabra", detalle:"El pepito sin carne.", comida:"pepito", cartel:"espinacas y cabra" },
-    { id:"pi-berenjena-sobrasada", nombre:"Berenjenas rellenas de sobrasada ibérica", detalle:"Al horno, con el punto de la sobrasada.", comida:"berenjena", cartel:"al horno" },
-    { id:"pi-berenjena-atun", nombre:"Berenjenas con atún y verduras", detalle:"Rellenas y ligeras.", comida:"berenjena", cartel:"atún y verduras" }
-  ]},
-  { titulo:"Carnes y guisos", nota:"a fuego lento", platos:[
-    { id:"ca-ast", nombre:"Pollo a l'ast con patatas", detalle:"Asado entero. Los fines de semana, mejor encargarlo.", comida:"pollo", cartel:"a l'ast", unidad:"pollo", unidades:"pollos" },
-    { id:"ca-rabo", nombre:"Rabo de toro", detalle:"Guisado hasta que se separa solo del hueso.", comida:"guiso", cartel:"especial" },
-    { id:"ca-codillo", nombre:"Codillo", detalle:"Tierno por dentro y dorado por fuera.", comida:"guiso", cartel:"tierno" },
-    { id:"ca-manitas", nombre:"Manitas de cerdo", detalle:"Para mojar pan.", comida:"guiso", cartel:"para mojar pan" },
-    { id:"ca-solomillo", nombre:"Solomillo con hojaldre", detalle:"Envuelto en hojaldre y horneado.", comida:"pepito", cartel:"en hojaldre" },
-    { id:"ca-canela", nombre:"Pollo a la canela", detalle:"Un guiso de pollo distinto, con un toque de canela.", comida:"pollo", cartel:"a la canela" }
-  ]}
-];
-/* ===================== fin de la configuración ===================== */
-
-const DIAS = ["domingo","lunes","martes","miércoles","jueves","viernes","sábado"];
-const euros = n => new Intl.NumberFormat("es-ES",{style:"currency",currency:"EUR"}).format(n);
-const $ = id => document.getElementById(id);
-function crear(etiqueta, clase, texto){
-  const el = document.createElement(etiqueta);
-  if (clase) el.className = clase;
-  if (texto != null) el.textContent = texto;
-  return el;
-}
-
-/* ---------- Catálogo ---------- */
-const PLATOS = new Map();
-PIZARRA.platos.forEach(p => PLATOS.set(p.id, p));
-CASA.forEach(g => g.platos.forEach(p => PLATOS.set(p.id, p)));
-const nombreCompleto = p => p.uds ? p.nombre + " (" + p.uds + " unidades)" : p.nombre;
-function unidad(p, n){
-  if (p.unidad) return n === 1 ? p.unidad : p.unidades;
-  return n === 1 ? "ración" : "raciones";
-}
-
-/* ---------- Estado: abierto o cerrado ---------- */
-(function estadoDeHoy(){
-  const ahora = new Date();
-  const diaTexto = new Intl.DateTimeFormat("es-ES",{weekday:"long",timeZone:ZONA}).format(ahora);
-  const hhmm = new Intl.DateTimeFormat("en-GB",{hour:"2-digit",minute:"2-digit",hour12:false,timeZone:ZONA}).format(ahora);
-  const indice = DIAS.indexOf(diaTexto);
-  const $estado = $("estado");
-  if (indice < 0) return;
-  function proxima(){
-    for (let i = 1; i <= 7; i++){
-      const d = (indice + i) % 7;
-      if (HORARIO[d]) return (i === 1 ? "mañana" : "el " + DIAS[d]) + " a las " + HORARIO[d][0];
-    }
-    return "";
-  }
-  const hoy = HORARIO[indice];
-  if (hoy && hhmm >= hoy[0] && hhmm < hoy[1]){
-    $estado.textContent = "Abierto ahora, hasta las " + hoy[1];
-  } else if (hoy && hhmm < hoy[0]){
-    $estado.textContent = "Hoy abrimos a las " + hoy[0];
-  } else {
-    $estado.classList.add("cerrado");
-    $estado.textContent = "Cerrado. Abrimos " + proxima();
-  }
-})();
-
-/* ---------- Encargo (se recuerda en este navegador) ---------- */
-const encargo = new Map();   // id -> cantidad
-const CLAVE = "lur-encargo-v1";
-try {
-  const guardado = JSON.parse(localStorage.getItem(CLAVE) || "[]");
-  guardado.forEach(([id, n]) => { if (PLATOS.has(id) && n > 0) encargo.set(id, n); });
-} catch (e) { /* sin almacenamiento: el encargo vive solo en esta visita */ }
-function guardar(){
-  try { localStorage.setItem(CLAVE, JSON.stringify([...encargo])); } catch (e) {}
-}
-function cambiar(id, delta){
-  const n = (encargo.get(id) || 0) + delta;
-  if (n <= 0) encargo.delete(id); else encargo.set(id, n);
-  guardar();
-  pintarEncargo();
-}
-
-/* ---------- Pizarra ---------- */
-const $pizarra = $("pizarra-lineas");
-$("pizarra-dia").textContent = PIZARRA.dia;
-$("desde").textContent = euros(Math.min(...PIZARRA.platos.map(p => p.precio)));
-PIZARRA.platos.forEach((p, i) => {
-  const li = crear("li"); li.style.setProperty("--i", i);
-  const b = crear("button","tiza"); b.type = "button"; b.dataset.plato = p.id;
-  b.append(
-    crear("span","t-nombre",(p.uds ? p.uds + " " : "") + p.nombre),
-    crear("span","t-precio",euros(p.precio)),
-    crear("span","t-mas","+")
-  );
-  li.append(b); $pizarra.append(li);
-});
-$pizarra.addEventListener("click", e => {
-  const b = e.target.closest(".tiza"); if (!b) return;
-  cambiar(b.dataset.plato, 1);
-  anunciar(nombreCompleto(PLATOS.get(b.dataset.plato)) + " añadido al encargo");
-});
-
-/* ---------- Combinaciones ---------- */
-(function pintarCombos(){
-  const $combos = $("combos");
-  const validos = COMBOS.filter(par => par.every(id => PLATOS.has(id)));
-  if (!validos.length){ $combos.closest("section").hidden = true; return; }
-  let minimo = Infinity;
-  validos.forEach(par => {
-    const platos = par.map(id => PLATOS.get(id));
-    const suma = platos.reduce((t, p) => t + p.precio, 0);
-    minimo = Math.min(minimo, suma);
-    const art = crear("article","combo");
-    const ul = crear("ul");
-    platos.forEach(p => {
-      const li = crear("li",null,(p.uds ? p.uds + " " : "") + p.nombre + " ");
-      li.append(crear("span",null,euros(p.precio)));
-      ul.append(li);
-    });
-    const b = crear("button","boton","Añadir los dos"); b.type = "button";
-    b.addEventListener("click", () => {
-      par.forEach(id => encargo.set(id, (encargo.get(id) || 0) + 1));
-      guardar(); pintarEncargo();
-      b.textContent = "Añadidos";
-      anunciar("Combinación añadida al encargo");
-      setTimeout(() => { b.textContent = "Añadir los dos"; }, 1600);
-    });
-    art.append(ul, crear("p","suma",euros(suma)), b);
-    $combos.append(art);
-  });
-  $("combo-min").textContent = euros(minimo);
-})();
-
-/* ---------- Platos de la casa ---------- */
-const $grupos = $("grupos");
-CASA.forEach(grupo => {
-  const sec = crear("section","grupo");
-  const cab = crear("div","grupo-cab");
-  cab.append(crear("h3",null,grupo.titulo), crear("p",null,grupo.nota));
-  const rej = crear("div","bandejas");
-  grupo.platos.forEach(p => {
-    const ficha = crear("article","plato-ficha");
-    const bandeja = crear("div","bandeja"); bandeja.setAttribute("aria-hidden","true");
-    bandeja.append(crear("div","comida c-" + p.comida), crear("span","cartelito",p.cartel));
-    const b = crear("button","anadir","Añadir"); b.type = "button"; b.dataset.plato = p.id;
-    ficha.append(bandeja, crear("h4",null,p.nombre), crear("p","detalle",p.detalle), b);
-    rej.append(ficha);
-  });
-  sec.append(cab, rej);
-  $grupos.append(sec);
-});
-$grupos.addEventListener("click", e => {
-  const b = e.target.closest(".anadir"); if (!b) return;
-  cambiar(b.dataset.plato, 1);
-  anunciar(PLATOS.get(b.dataset.plato).nombre + " añadido al encargo");
-});
-
-/* ---------- Tique ---------- */
-const $lineas = $("lineas"), $vacio = $("vacio"), $aviso = $("aviso"), $barra = $("barra-encargo");
-const $totales = $("totales"), $importe = $("total-importe"), $totalNota = $("total-nota");
-function anunciar(texto){ $("anuncio").textContent = texto; }
-
-function resumen(){
-  let unidades = 0, importe = 0, sinPrecio = 0;
-  encargo.forEach((n, id) => {
-    const p = PLATOS.get(id); unidades += n;
-    if (p.precio != null) importe += p.precio * n; else sinPrecio += 1;
-  });
-  return { unidades, importe, sinPrecio };
-}
-
-function pintarEncargo(){
-  $lineas.replaceChildren();
-  encargo.forEach((n, id) => {
-    const p = PLATOS.get(id);
-    const li = crear("li");
-    const nombre = crear("span","nombre",nombreCompleto(p));
-    nombre.append(crear("small",null, p.precio != null
-      ? euros(p.precio) + " la ración" + (n > 1 ? " · " + euros(p.precio * n) : "")
-      : "Precio del día, te lo confirmamos"));
-    const cant = crear("div","cantidad");
-    const menos = crear("button",null,"−"); menos.type = "button"; menos.dataset.accion = "menos"; menos.dataset.plato = id;
-    menos.setAttribute("aria-label","Quitar una " + unidad(p,1) + " de " + p.nombre);
-    const out = crear("output",null,String(n));
-    const mas = crear("button",null,"+"); mas.type = "button"; mas.dataset.accion = "mas"; mas.dataset.plato = id;
-    mas.setAttribute("aria-label","Añadir una " + unidad(p,1) + " de " + p.nombre);
-    cant.append(menos, out, mas);
-    li.append(nombre, cant);
-    $lineas.append(li);
-  });
-
-  const r = resumen();
-  $vacio.hidden = r.unidades > 0;
-  $totales.hidden = r.unidades === 0;
-  $importe.textContent = euros(r.importe);
-  $totalNota.textContent = r.sinPrecio
-    ? "Más " + r.sinPrecio + (r.sinPrecio === 1 ? " plato" : " platos") + " de la casa con precio del día."
-    : "Según los precios de la pizarra.";
-  $aviso.hidden = r.unidades === 0;
-  const etiqueta = r.unidades ? " (" + r.unidades + ")" + (r.importe ? " · " + euros(r.importe) : "") : "";
-  $aviso.textContent = "Ver mi encargo" + etiqueta;
-  $barra.textContent = "Mi encargo" + etiqueta;
-
-  document.querySelectorAll(".tiza").forEach(b => {
-    const p = PLATOS.get(b.dataset.plato), n = encargo.get(b.dataset.plato) || 0;
-    b.classList.toggle("dentro", n > 0);
-    b.querySelector(".t-mas").textContent = n > 0 ? n : "+";
-    b.setAttribute("aria-label","Añadir " + nombreCompleto(p) + ", " + euros(p.precio) + (n ? ". Llevas " + n : ""));
-  });
-  document.querySelectorAll(".anadir").forEach(b => {
-    const n = encargo.get(b.dataset.plato) || 0;
-    b.classList.toggle("dentro", n > 0);
-    b.textContent = n > 0 ? "Añadido: " + n : "Añadir";
-    b.setAttribute("aria-label","Añadir " + PLATOS.get(b.dataset.plato).nombre + " al encargo" + (n ? ". Llevas " + n : ""));
-  });
-}
-$lineas.addEventListener("click", e => {
-  const b = e.target.closest("button[data-accion]"); if (!b) return;
-  cambiar(b.dataset.plato, b.dataset.accion === "mas" ? 1 : -1);
-  const otro = $lineas.querySelector('button[data-plato="' + b.dataset.plato + '"][data-accion="' + b.dataset.accion + '"]');
-  if (otro) otro.focus();
-});
-
-/* ---------- Envío por WhatsApp ---------- */
-const $form = $("tique"), $nombre = $("nombre"), $dia = $("dia"), $hora = $("hora");
-const $eNombre = $("e-nombre"), $eDia = $("e-dia"), $eHora = $("e-hora");
-$dia.min = new Intl.DateTimeFormat("en-CA",{timeZone:ZONA,year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
-
-function fallo($el, texto){ $el.textContent = texto; $el.hidden = false; return false; }
-function revisarDia(){
-  if (!$dia.value) return fallo($eDia,"Elige el día en que pasarás a recogerlo.");
-  if (!HORARIO[new Date($dia.value + "T12:00:00").getDay()]) return fallo($eDia,"Ese día cerramos. Elige otro.");
-  if ($dia.value < $dia.min) return fallo($eDia,"Ese día ya ha pasado. Elige hoy o un día posterior.");
-  $eDia.hidden = true; return true;
-}
-function revisarHora(){
-  if (!$hora.value || !$dia.value){ $eHora.hidden = true; return true; }
-  const h = HORARIO[new Date($dia.value + "T12:00:00").getDay()];
-  if (h && ($hora.value < h[0] || $hora.value > h[1]))
-    return fallo($eHora,"Ese día abrimos de " + h[0] + " a " + h[1] + ". Elige una hora dentro del horario.");
-  $eHora.hidden = true; return true;
-}
-$dia.addEventListener("change", () => { revisarDia(); revisarHora(); });
-$hora.addEventListener("change", revisarHora);
-$nombre.addEventListener("input", () => { if ($nombre.value.trim()) $eNombre.hidden = true; });
-
-$form.addEventListener("submit", e => {
-  e.preventDefault();
-  if (encargo.size === 0){
-    $vacio.hidden = false; $vacio.scrollIntoView({block:"center"});
-    $vacio.querySelector("a").focus(); return;
-  }
-  const nombreOk = $nombre.value.trim().length > 0;
-  $eNombre.hidden = nombreOk;
-  const diaOk = revisarDia();
-  if (!nombreOk){ $nombre.focus(); return; }
-  if (!diaOk){ $dia.focus(); return; }
-  if (!revisarHora()){ $hora.focus(); return; }
-
-  const fecha = new Date($dia.value + "T12:00:00");
-  const diaLargo = new Intl.DateTimeFormat("es-ES",{weekday:"long",day:"numeric",month:"long"}).format(fecha);
-  const notas = $("notas").value.trim();
-  const lineas = [];
-  encargo.forEach((n, id) => {
-    const p = PLATOS.get(id);
-    lineas.push("• " + n + " " + unidad(p,n) + " de " + nombreCompleto(p) + (p.precio != null ? " (" + euros(p.precio * n) + ")" : ""));
-  });
-  const r = resumen();
-  let mensaje = "Hola, quiero hacer un encargo:\n\n" + lineas.join("\n");
-  if (r.importe) mensaje += "\n\nTotal estimado: " + euros(r.importe) + (r.sinPrecio ? " más los platos sin precio" : "");
-  mensaje += "\n\nRecogida: " + diaLargo + ($hora.value ? ", sobre las " + $hora.value : "") +
-             "\nA nombre de: " + $nombre.value.trim();
-  if (notas) mensaje += "\nNotas: " + notas;
-  mensaje += "\n\n¿Me lo confirmáis? Gracias.";
-  $("vista-texto").textContent = mensaje;
-  $("vista-enlace").href = "https://wa.me/?text=" + encodeURIComponent(mensaje);
-  $("vista").hidden = false;
-  $("vista").scrollIntoView({block:"center"});
-  $("vista-enlace").focus({preventScroll:true});
-});
-
-/* ---------- El aviso flotante se esconde cuando el tique está a la vista ---------- */
-if ("IntersectionObserver" in window){
-  const aLaVista = new Set();
-  const ojo = new IntersectionObserver(entradas => {
-    entradas.forEach(en => en.isIntersecting ? aLaVista.add(en.target) : aLaVista.delete(en.target));
-    $aviso.style.visibility = aLaVista.size ? "hidden" : "visible";
-  }, {threshold:.15});
-  ojo.observe($form); ojo.observe($("pizarra"));
-}
-
-pintarEncargo();
-</script>
-
-</body></html>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-mas" viewBox="0 0 16 16"><path d="M8 1.6v12.8M1.6 8h12.8" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-menos" viewBox="0 0 16 16"><path d="M1.6 8h12.8" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-izq" viewBox="0 0 20 20"><path d="M12.6 3.4 6 10l6.6 6.6" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-der" viewBox="0 0 20 20"><path d="M7.4 3.4 14 10l-6.6 6.6" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 18 18"><path d="M5.2 1.8 7 5.7 5.3 7.4a11 11 0 0 0 5.3 5.3l1.7-1.7 3.9 1.8c.3 2-1 3.6-2.900 3.500C7.500 16 2 10.500 1.700 4.700 1.600 2.800 3.200 1.500 5.200 1.800Z" fill="currentColor"/></symbol>
+</defs></svg>
+<script src="lur.js"></script>
+</body>
+</html>
